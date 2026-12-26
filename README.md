@@ -1,0 +1,82 @@
+# São Paulo: Shutoko Paulista
+
+Mapa da cidade de São Paulo para o **Assetto Corsa**, por Lorenzo Leonardos: a Marginal Pinheiros inteira, as pontes, a Av. Europa e a Av. Paulista, com trânsito, radares nos lugares reais e um circuito fechado de 37,9 km.
+
+**[Baixar a versão mais nova](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest)** · [English](#english)
+
+![Ponte Estaiada vista da Marginal Pinheiros, com trânsito, no fim da tarde](imagens/capa.jpg)
+
+| ![Três carros na largada do circuito, com a Ponte Estaiada ao fundo](imagens/circuito.jpg)<br>Circuito na Marginal | ![Av. Paulista vista da pista, com a ciclovia no canteiro](imagens/paulista.jpg)<br>Av. Paulista |
+|:---:|:---:|
+| ![Av. Europa arborizada, com a linha dupla amarela](imagens/europa.jpg)<br>**Av. Europa** | ![Tabuleiro da Ponte Estaiada à noite, com os prédios acesos](imagens/estaiada_noite.jpg)<br>**Ponte Estaiada à noite** |
+
+## O que tem
+
+- Marginal Pinheiros dos dois lados, pista expressa e pista local, do Cebolão ao Socorro, com as alças e as pontes sobre o rio.
+- Caminho até a Paulista: Ponte Cidade Jardim, Av. Cidade Jardim, Túnel Max Feffer, Av. Europa, R. Colômbia, R. Augusta e Av. Paulista.
+- Trânsito com carros brasileiros, semáforos funcionando e o trem da Linha 9.
+- 57 radares fixos da CET, nos lugares e com os limites reais, e um aplicativo que mostra o próximo.
+- 52 pontos de partida, entre eles quatro postos de encontro de carros.
+- Circuito fechado na Marginal, com boxes, para até 32 carros.
+- Nenhum caminho sem saída: onde o mapa acaba, a avenida tem um retorno.
+
+## O que precisa
+
+- Assetto Corsa, [Content Manager](https://acstuff.club/app/) e [Custom Shaders Patch](https://acstuff.club/patch/) (CSP). Sem o CSP, a pista não abre.
+- 4 GB livres no disco, além do zip. Recomendado: 16 GB de memória e placa de vídeo de 8 GB.
+
+Esta versão foi testada no CSP 0.3.0-preview322, com o Pure. Se for instalar o CSP agora, escolha a versão 0.3.1. Sem o Pure, o mapa ainda não foi testado.
+
+## Instalar
+
+1. Baixe o `SaoPaulo_Shutoko_Paulista_v1.1.zip` na [página de download](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest). Os arquivos "Source code" de lá não contêm o mapa.
+2. Extraia o zip inteiro dentro da pasta do jogo, a que tem o `AssettoCorsa.exe`.
+3. Confira se existe o arquivo `assettocorsa\content\tracks\sp_marginal_pinheiros\models.ini`.
+
+Já tem uma versão anterior do mapa? Extraia por cima e aceite trocar os arquivos.
+
+## Dirigir
+
+No Content Manager, abra **Drive**, **Quick**:
+
+- **Sozinho:** escolha a pista "São Paulo: Marginal Pinheiros, Europa e Paulista".
+- **No trânsito:** na mesma pista, abra **MORE** e, em "Custom modes", escolha "São Paulo: trânsito livre". A tela de destinos abre no começo e volta com a tecla B ou com o R3 do controle. Os ajustes do trânsito ficam nela.
+- **No circuito:** escolha o traçado "São Paulo: Circuito Marginal Pinheiros".
+
+O `LEIA-ME_SaoPaulo.txt`, dentro do zip, explica os ajustes e como remover o mapa.
+
+## Servidor
+
+O `SaoPaulo_servidor_v1.1.zip` é só para quem vai hospedar. Ele traz os arquivos para o [AssettoServer](https://github.com/compujuckel/AssettoServer), com trânsito na cidade e no circuito, e um passo a passo. Quem joga só precisa do zip do mapa.
+
+> **Atenção:** esses arquivos ainda não rodaram num servidor de verdade. Faça um teste com duas pessoas antes de abrir ao público.
+
+## O que ainda não está perfeito
+
+- Em quatro cruzamentos e na Consolação, alguns carros do trânsito andam em cima da linha.
+- O replay do jogo não grava o trânsito: nele, as ruas aparecem vazias.
+- Pista molhada e pingos só existem na versão do CSP para apoiadores. Na pública, a chuva só escurece o céu.
+
+Achou um defeito? Abra uma [Issue](https://github.com/lleonardos/AC-Sao-Paulo/issues) com o lugar e uma foto da tela.
+
+## Fontes e licenças
+
+- **Ruas:** © colaboradores do OpenStreetMap, licença [ODbL](https://www.openstreetmap.org/copyright). Os dados derivados do OpenStreetMap usados no mapa seguem a mesma licença; quem quiser recebê-los pode pedir na aba [Issues](https://github.com/lleonardos/AC-Sao-Paulo/issues).
+- **Planta viária, relevo a laser, foto aérea, prédios e vagas da Zona Azul:** GeoSampa, Prefeitura de São Paulo, licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dados recortados e modificados; as partes do mapa feitas com eles seguem a mesma licença.
+- **Radares:** Companhia de Engenharia de Tráfego (CET), base [Fiscalização Eletrônica do Trânsito](https://dados.prefeitura.sp.gov.br/dataset/fiscalizacao-eletronica-do-transito), licença Creative Commons Atribuição. Sentido e ponto exato conferidos em fotos de rua.
+- **Nomes de lojas:** © Overture Maps Foundation, com dados da Meta, Microsoft, Uberall e PinMeTo ([CDLA-Permissive 2.0](https://cdla.dev/permissive-2-0/)), da Foursquare ([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), Copyright 2024 Foursquare Labs, Inc. All rights reserved; [aviso](https://opensource.foursquare.com/places-notice-txt)) e da AllThePlaces (CC0). Dados filtrados, renomeados e reposicionados.
+- **Horizonte:** Copernicus DEM GLO-30, © DLR e.V. 2010-2014 e © Airbus Defence and Space GmbH 2014-2018, fornecido pelo COPERNICUS da União Europeia e ESA; contém dados Copernicus Sentinel-2 modificados; Google Open Buildings 2.5D Temporal, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+A licença MIT deste repositório não se aplica a esses dados. Nomes e marcas são dos seus donos e aparecem só para retratar as ruas; o mapa não tem ligação com nenhum deles.
+
+## English
+
+A map of São Paulo, Brazil, for **Assetto Corsa**, by Lorenzo Leonardos: the whole Marginal Pinheiros expressway on both sides of the river, its bridges, Av. Europa and Av. Paulista. It has Brazilian traffic with working traffic lights, 57 speed cameras in their real locations, 52 starting points, four car meet spots and a closed 37.9 km circuit for up to 32 cars.
+
+**[Download the latest version](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest)**
+
+1. You need [Content Manager](https://acstuff.club/app/) and [Custom Shaders Patch](https://acstuff.club/patch/) (CSP). The map does not load without CSP. It was tested on CSP 0.3.0-preview322 with Pure; if you are installing CSP now, pick 0.3.1.
+2. Extract the whole `SaoPaulo_Shutoko_Paulista_v1.1.zip` into the game folder, the one that contains `AssettoCorsa.exe`.
+3. In Content Manager, open **Drive**, **Quick** and pick the São Paulo track. For traffic, open **MORE** and, under "Custom modes", choose "São Paulo: trânsito livre".
+
+`README_SaoPaulo.txt`, inside the zip, has the full instructions. `SaoPaulo_servidor_v1.1.zip` is only for people hosting an AssettoServer; those files have not been run on a real server yet. Data sources and licences are listed above; data derived from OpenStreetMap is available on request in the [Issues](https://github.com/lleonardos/AC-Sao-Paulo/issues) tab.
