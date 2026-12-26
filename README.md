@@ -2,7 +2,7 @@
 
 Mapa da cidade de São Paulo para o **Assetto Corsa**, por Lorenzo Leonardos: a Marginal Pinheiros inteira, as pontes, a Av. Europa e a Av. Paulista, com trânsito, radares nos lugares reais e um circuito fechado de 37,9 km.
 
-**[Baixar a versão mais nova](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest)** · [English](#english)
+**[Baixar a versão mais nova](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest)** · [Jogar com trânsito, passo a passo](#jogar-com-trânsito-passo-a-passo) · [English](#english)
 
 ![Ponte Estaiada vista da Marginal Pinheiros, com trânsito, no fim da tarde](imagens/capa.jpg)
 
@@ -29,7 +29,7 @@ Esta versão foi testada no CSP 0.3.0-preview322, com o Pure. Se for instalar o 
 
 ## Instalar
 
-1. Baixe o `SaoPaulo_Shutoko_Paulista_v1.1.zip` na [página de download](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest). Os arquivos "Source code" de lá não contêm o mapa.
+1. Baixe o zip do mapa, `SaoPaulo_Shutoko_Paulista`, na [página de download](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest). Os arquivos "Source code" de lá não contêm o mapa.
 2. Extraia o zip inteiro dentro da pasta do jogo, a que tem o `AssettoCorsa.exe`.
 3. Confira se existe o arquivo `assettocorsa\content\tracks\sp_marginal_pinheiros\models.ini`.
 
@@ -39,15 +39,59 @@ Já tem uma versão anterior do mapa? Extraia por cima e aceite trocar os arquiv
 
 No Content Manager, abra **Drive**, **Quick**:
 
-- **Sozinho:** escolha a pista "São Paulo: Marginal Pinheiros, Europa e Paulista".
-- **No trânsito:** na mesma pista, abra **MORE** e, em "Custom modes", escolha "São Paulo: trânsito livre". A tela de destinos abre no começo e volta com a tecla B ou com o R3 do controle. Os ajustes do trânsito ficam nela.
+- **Sozinho:** escolha a pista "São Paulo: Marginal Pinheiros, Europa e Paulista" e a sessão Practice. O aplicativo "Destinos SP" abre a tela para escolher de onde sair.
 - **No circuito:** escolha o traçado "São Paulo: Circuito Marginal Pinheiros".
+- **No trânsito:** siga o passo a passo abaixo.
 
-O `LEIA-ME_SaoPaulo.txt`, dentro do zip, explica os ajustes e como remover o mapa.
+O `LEIA-ME_SaoPaulo.txt`, dentro do zip, explica os outros ajustes e como remover o mapa.
+
+## Jogar com trânsito, passo a passo
+
+### 1. Escolha o modo no Content Manager
+
+Vá em **Drive** e **Quick** (1). Clique na foto da pista (2) e escolha "São Paulo: Marginal Pinheiros, Europa e Paulista"; o carro pode ser qualquer um. Abra **MORE** (3) e, em "Custom modes", escolha **São Paulo: trânsito livre** (4). Depois clique em **Go!** (5).
+
+![Tela Quick do Content Manager com o menu MORE aberto e o modo São Paulo: trânsito livre destacado](imagens/passo1_modo.jpg)
+
+O modo não está na lista? Extraia o zip inteiro na pasta do jogo, sem arrastar para o Content Manager, e confira se existe a pasta `assettocorsa\extension\lua\new-modes\sp_transito_livre`. O modo "Traffic", da mesma lista, não é o deste mapa.
+
+### 2. Escolha de onde sair
+
+A tela "Escolha o destino" abre no começo da sessão. São 52 lugares em quatro grupos: postos de encontro, outros postos, Marginal e pontes, e avenidas.
+
+![Tela Escolha o destino, com a lista de postos, o mapa da cidade e a foto aérea das vagas](imagens/passo2_destino.jpg)
+
+| | Teclado | Controle | Mouse |
+|:---|:---|:---|:---|
+| Mudar de lugar ou de grupo | setas | direcional | clique na lista, nas abas ou no mapa |
+| Ir para o lugar | Enter | A (Xbox) ou X (PlayStation) | botão "Ir para lá" |
+| Fechar a tela | Esc | B (Xbox) ou bolinha (PlayStation) | botão "Fechar" |
+| Abrir de novo | B | R3 | botão "Menu", com o carro parado |
+
+Com volante, ligue um botão em "Confirmar no volante", no rodapé dessa tela.
+
+### 3. Ajuste o trânsito
+
+Na mesma tela, clique em **Ajustes do trânsito**.
+
+![Painel de ajustes do modo São Paulo: trânsito livre](imagens/passo3_ajustes.jpg)
+
+- **Trânsito:** Madrugada, Leve, Normal, Intenso ou Hora do rush. Se o jogo ficar lento, use Madrugada ou Leve.
+- **Dificuldade:** Tranquilo, Normal ou Difícil.
+- **Chuva** e **Som do trânsito**.
+- **Voltar para a pista** põe o carro na rua mais perto, **Zerar corrida** recomeça os pontos e **Dirigir** fecha o painel.
+
+Esses ajustes também aparecem na tela do passo 1, antes de entrar no jogo.
+
+### 4. Dirija
+
+Passar perto dos outros carros em velocidade soma pontos e aumenta o multiplicador. Bater zera a conta. O painel fica no canto de cima, à direita, com os pontos, o recorde e a velocidade média. Ao lado dele aparecem o limite e a distância do próximo radar: passar acima do limite dá multa.
+
+![Carro na Marginal Pinheiros no meio do trânsito, com o painel de pontos e o aviso de radar ampliados](imagens/passo4_dirigindo.jpg)
 
 ## Servidor
 
-O `SaoPaulo_servidor_v1.1.zip` é só para quem vai hospedar. Ele traz os arquivos para o [AssettoServer](https://github.com/compujuckel/AssettoServer), com trânsito na cidade e no circuito, e um passo a passo. Quem joga só precisa do zip do mapa.
+O outro zip da página de download, `SaoPaulo_servidor`, é só para quem vai hospedar. Ele traz os arquivos para o [AssettoServer](https://github.com/compujuckel/AssettoServer), com trânsito na cidade e no circuito, e um passo a passo. Quem joga só precisa do zip do mapa.
 
 > **Atenção:** esses arquivos ainda não rodaram num servidor de verdade. Faça um teste com duas pessoas antes de abrir ao público.
 
@@ -76,7 +120,14 @@ A map of São Paulo, Brazil, for **Assetto Corsa**, by Lorenzo Leonardos: the wh
 **[Download the latest version](https://github.com/lleonardos/AC-Sao-Paulo/releases/latest)**
 
 1. You need [Content Manager](https://acstuff.club/app/) and [Custom Shaders Patch](https://acstuff.club/patch/) (CSP). The map does not load without CSP. It was tested on CSP 0.3.0-preview322 with Pure; if you are installing CSP now, pick 0.3.1.
-2. Extract the whole `SaoPaulo_Shutoko_Paulista_v1.1.zip` into the game folder, the one that contains `AssettoCorsa.exe`.
-3. In Content Manager, open **Drive**, **Quick** and pick the São Paulo track. For traffic, open **MORE** and, under "Custom modes", choose "São Paulo: trânsito livre".
+2. Extract the whole `SaoPaulo_Shutoko_Paulista` zip into the game folder, the one that contains `AssettoCorsa.exe`.
+3. In Content Manager, open **Drive**, **Quick** and pick the São Paulo track.
 
-`README_SaoPaulo.txt`, inside the zip, has the full instructions. `SaoPaulo_servidor_v1.1.zip` is only for people hosting an AssettoServer; those files have not been run on a real server yet. Data sources and licences are listed above; data derived from OpenStreetMap is available on request in the [Issues](https://github.com/lleonardos/AC-Sao-Paulo/issues) tab.
+**Driving in traffic** ([see the pictures](#jogar-com-trânsito-passo-a-passo)):
+
+1. In **Drive**, **Quick**, pick the track, open **MORE** and, under "Custom modes", choose **São Paulo: trânsito livre**. Then click **Go!**
+2. The "Escolha o destino" screen opens at the start. Pick one of the 52 places with the arrow keys, the D-pad or the mouse, then press Enter, A (Xbox), Cross (PlayStation) or the yellow button. Press B on the keyboard or R3 to open it again.
+3. "Ajustes do trânsito" sets the amount of traffic, from "Madrugada" (very light) to "Hora do rush" (rush hour), plus difficulty, rain and sound.
+4. Passing close to other cars at speed scores points. A crash resets the score.
+
+`README_SaoPaulo.txt`, inside the zip, has the full instructions. The `SaoPaulo_servidor` zip is only for people hosting an AssettoServer; those files have not been run on a real server yet. Data sources and licences are listed above; data derived from OpenStreetMap is available on request in the [Issues](https://github.com/lleonardos/AC-Sao-Paulo/issues) tab.
