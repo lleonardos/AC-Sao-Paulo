@@ -45,6 +45,28 @@ No Content Manager, abra **Drive**, **Quick**:
 
 O `LEIA-ME_SaoPaulo.txt`, dentro do zip, explica os outros ajustes e como remover o mapa.
 
+## Controle de PS5 (DualSense)
+
+O perfil de controle usado nos testes do mapa com o DualSense está em [`controles/ps5.ini`](controles/ps5.ini). Para usar:
+
+1. Baixe o arquivo `ps5.ini` e copie para `Documentos\Assetto Corsa\cfg\controllers\savedsetups`.
+2. No Content Manager, abra **Settings**, **Assetto Corsa**, **Controls** e carregue o perfil `ps5` na lista de perfis salvos.
+
+O que cada botão faz nesse perfil:
+
+| Botão | Função |
+|---|---|
+| Analógico esquerdo | Direção |
+| R2 e L2 | Acelerador e freio |
+| ✕ e □ | Subir e reduzir marcha |
+| ○ | Freio de mão |
+| △ | Buzina |
+| Seta para cima | Faróis |
+| Setas para os lados e para baixo | Olhar para os lados e para trás |
+| Create | Trocar de câmera |
+
+Piscar o farol fica na tecla G do teclado. Carregar o perfil troca os controles atuais do jogo: se quiser voltar depois, salve os seus antes, na mesma tela.
+
 ## Jogar com trânsito, passo a passo
 
 ### 1. Escolha o modo no Content Manager
@@ -129,5 +151,7 @@ A map of São Paulo, Brazil, for **Assetto Corsa**, by Lorenzo Leonardos: the wh
 2. The "Escolha o destino" screen opens at the start. Pick one of the 52 places with the arrow keys, the D-pad or the mouse, then press Enter, A (Xbox), Cross (PlayStation) or the yellow button. Press B on the keyboard or R3 to open it again.
 3. "Ajustes do trânsito" sets the amount of traffic, from "Madrugada" (very light) to "Hora do rush" (rush hour), plus difficulty, rain and sound.
 4. Passing close to other cars at speed scores points. A crash resets the score.
+
+A controller profile for the PS5 DualSense is in [`controles/ps5.ini`](controles/ps5.ini): copy it to `Documents\Assetto Corsa\cfg\controllers\savedsetups` and load it in Content Manager under **Settings**, **Assetto Corsa**, **Controls**.
 
 `README_SaoPaulo.txt`, inside the zip, has the full instructions. The `SaoPaulo_servidor` zip is only for people hosting an AssettoServer; those files have not been run on a real server yet. Data sources and licences are listed above; data derived from OpenStreetMap is available on request in the [Issues](https://github.com/lleonardos/AC-Sao-Paulo/issues) tab.
